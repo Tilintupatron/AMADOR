@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Leslie 🖤</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 2.8em;
+}
+
+p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 1.2em;
+    line-height: 1.7;
+}
+
+.corazon {
+    font-size: 4em;
+    animation: latir 1s infinite;
+}
+
+@keyframes latir {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.galeria {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 230px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255,77,109,0.4);
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="corazon">🖤</div>
+
+<h1>Feliz 14 de Febrero, mi amor</h1>
+
+<p>
+Leslie, este pequeño rincón en internet existe solo para ti.  
+Porque incluso a la distancia, mi corazón siempre sabe dónde pertenece.  
+Me encanta tu voz, tu sonrisa, tu forma de mirarme y todo lo que eres.  
+Siempre has sido tú, siempre serás tú.
+</p>
+
+<div class="galeria">
+    <img src="foto1.jpg" alt="Mi amor">
+    <img src="foto2.jpg" alt="Mi vida">
+    <img src="foto3.jpg" alt="Siempre nosotros">
+</div>
+
+<footer>
+Con todo mi amor — tu niño 🖤
+</footer>
+
+</body>
+</html>
